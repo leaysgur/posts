@@ -9,12 +9,11 @@
     "format": "oxfmt"
   },
   "devDependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/ts-plugin": "^1.10.12",
-    "@types/node": "^26.6.5",
-    "astro": "^7.3.8",
-    "oxfmt": "^0.73.0",
-    "typescript": "^6.0.3",
-    "vite": "^8.3.4"
+    "@astrojs/rss": "^4.0.20",
+    "@types/node": "^26.6.11",
+    "astro": "^7.4.14",
+    "oxfmt": "^0.81.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   }
 }
