@@ -164,6 +164,25 @@
   padding-inline-start: var(--size-3);
 }
 
+:where(table) {
+  /* Scroll wide tables instead of overflowing the page */
+  display: block;
+  max-inline-size: fit-content;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+:where(th, td) {
+  padding-block: var(--size-1);
+  padding-inline: var(--size-2);
+  text-align: start;
+}
+
+:where(th) {
+  color: var(--text-2);
+  border-block-end: var(--size-0) solid var(--border);
+}
+
 :where(details) {
   padding-inline: var(--size-3);
   padding-block: var(--size-2);
